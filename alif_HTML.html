@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me 61 - Syifa Nur Alifiansyah</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #141E30, #243B55);
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #00aeff;
+            text-align: center;
+            padding: 20px;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        main {
+            max-width: 800px;
+            margin: 30px auto;
+            background: rgba(0,0,0,0.7);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.6);
+        }
+        h1, h2 {
+            color: #FFD700;
+        }
+        p {
+            line-height: 1.6;
+        }
+        .biodata {
+            margin: 15px 0;
+        }
+        .biodata strong {
+            display: inline-block;
+            width: 100px;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            font-size: 14px;
+            background: #111;
+        }
+        a {
+            color: #00CED1;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+            color: #1E90FF;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        ABOUT ME 61
+    </header>
+    <main>
+        <h1>Perkenalan Diri</h1>
+        <div class="biodata">
+            <p><strong>Nama:</strong> Syifa Nur Alifiansyah</p>
+            <p><strong>NIM:</strong> M0405241047</p>
+            <p><strong>Proxy:</strong> Abelian</p>
+            <p><strong>Program Studi:</strong> S1 Artificial Intelligence</p>
+            <p><strong>Universitas:</strong> IPB University</p>
+        </div>
+
+        <h2>Tentang Saya</h2>
+        <p>
+            Saya adalah mahasiswa S1 Artificial Intelligence di IPB University. Awalnya saya sama sekali tidal memiliki 
+            ketertarikan untuk masuk pada jurusan ini, namun setelah saya berkonsultasi dengan orang terdekat Saya 
+            akhirnya saya mengambil jurusan ini karena penggunaan saat ini yang cukup banyak di gunakan di berbagai kalangan
+            dan saya tertarik untuk mengembangkannya Memiliki selain itu, saya memiliki ketertarikan pada bidang teknologi dan inovasi. 
+            Saat ini saya terus mengembangkan kemampuan dalam bidang AI, matematika, dan problem-solving, 
+            serta aktif mengikuti kegiatan kampus dan organisasi. 
+            Saya bercita-cita untuk berkarier di perusahaan besar dan menjadi pribadi yang inspiratif bagi banyak orang.
+        </p>
+
+        <h2>Referensi Tambahan</h2>
+        <ul>
+            
+    </main>
+    <footer>
+        &copy; 2025 | About Me 61 - Syifa Nur Alifiansyah
+    </footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    // Fade-in main content
+    const main = document.querySelector("main");
+    main.style.opacity = 0;
+    main.style.transition = "opacity 2s ease-in-out";
+    setTimeout(() => {
+        main.style.opacity = 1;
+    }, 300);
+
+    // Efek ketik di header
+    const header = document.querySelector("header");
+    const text = "ABOUT ME 61";
+    header.textContent = "";
+    let i = 0;
+    function typeWriter() {
+        if (i < text.length) {
+            header.textContent += text.charAt(i);
+            i++;
+            setTimeout(typeWriter, 120);
+        }
+    }
+    typeWriter();
+
+    // Animasi slide-in untuk setiap paragraf
+    const paragraphs = document.querySelectorAll("p");
+    paragraphs.forEach((p, index) => {
+        p.style.opacity = 0;
+        p.style.transform = "translateX(-50px)";
+        p.style.transition = "all 1s ease-in-out";
+        setTimeout(() => {
+            p.style.opacity = 1;
+            p.style.transform = "translateX(0)";
+        }, 500 + index * 300);
+    });
+
+    // Efek hover bounce untuk link
+    const links = document.querySelectorAll("a");
+    links.forEach(link => {
+        link.addEventListener("mouseenter", () => {
+            link.style.transition = "transform 0.3s";
+            link.style.transform = "scale(1.2) rotate(5deg)";
+        });
+        link.addEventListener("mouseleave", () => {
+            link.style.transform = "scale(1) rotate(0deg)";
+        });
+    });
+
+    // Scroll reveal untuk h2
+    const headers = document.querySelectorAll("h2");
+    const revealOnScroll = () => {
+        headers.forEach(h2 => {
+            const rect = h2.getBoundingClientRect();
+            if (rect.top < window.innerHeight - 100) {
+                h2.style.opacity = 1;
+                h2.style.transform = "translateY(0)";
+            }
+        });
+    };
+    headers.forEach(h2 => {
+        h2.style.opacity = 0;
+        h2.style.transform = "translateY(50px)";
+        h2.style.transition = "all 1s ease-in-out";
+    });
+    window.addEventListener("scroll", revealOnScroll);
+
+    // Efek pulse untuk footer
+    const footer = document.querySelector("footer");
+    setInterval(() => {
+        footer.style.transition = "transform 0.5s ease-in-out";
+        footer.style.transform = "scale(1.05)";
+        setTimeout(() => {
+            footer.style.transform = "scale(1)";
+        }, 500);
+    }, 4000);
+});
+</script>
+
+</body>
+</html>
